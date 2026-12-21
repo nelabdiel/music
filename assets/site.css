@@ -275,6 +275,9 @@ h3 {
   grid-template-columns: 1fr;
   margin-top: clamp(3rem, 7vw, 5rem);
 }
+/* Same width the player had in the two-column layout (~487px), centered. */
+.player { width: 100%; max-width: 30.5rem; margin-inline: auto; }
+.player h3 { text-align: center; }
 .player iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
 
 .platforms {
