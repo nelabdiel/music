@@ -1,3 +1,3 @@
 Nel Abdiel
-music website: www.nelabdiel.com
+music website: www.nelabdiel.com/music
 
